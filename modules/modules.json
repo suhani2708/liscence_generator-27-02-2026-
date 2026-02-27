@@ -1,0 +1,16 @@
+{
+  "modules": [
+    {
+      "id": "line_balancing",
+      "name": "Line Balancing",
+      "files": {
+        "excel": "Line balancing adv.xlsm",
+        "guide": "User_Guide.pptx"
+      },
+      "access_level": [
+        "student",
+        "teacher"
+      ]
+    }
+  ]
+}

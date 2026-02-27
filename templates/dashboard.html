@@ -1,0 +1,361 @@
+<!-- templates/dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard - Faculty Tool Box</title>
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+rel="stylesheet"
+/>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: "Poppins", sans-serif;
+background: #f9f9f9;
+padding-bottom: 30px;
+}
+.navbar {
+background: linear-gradient(135deg, #ff7b00, #ff9933);
+padding: 15px 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+color: white;
+box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.navbar-left {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+.logo {
+height: 80px;
+width: 150px;
+border-radius: 12px;
+object-fit: contain;
+background: white;
+padding: 4px;
+}
+.navbar h2 {
+font-size: 1.4rem;
+font-weight: 600;
+}
+.logout-btn {
+background: rgba(255, 255, 255, 0.2);
+color: white;
+border: none;
+padding: 8px 16px;
+border-radius: 8px;
+font-weight: 500;
+cursor: pointer;
+transition: background 0.2s;
+text-decoration: none;
+display: inline-block;
+font-family: "Poppins", sans-serif;
+}
+.logout-btn:hover {
+background: rgba(255, 255, 255, 0.3);
+}
+.content {
+padding: 30px;
+max-width: 1000px;
+margin: 0 auto;
+}
+.card {
+background: white;
+border-radius: 12px;
+padding: 25px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+margin-bottom: 25px;
+}
+h1 {
+font-size: 24px;
+margin-bottom: 20px;
+color: #333;
+}
+h3 {
+font-size: 18px;
+margin-bottom: 15px;
+color: #444;
+}
+label {
+display: block;
+margin: 12px 0 6px;
+font-weight: 500;
+color: #555;
+}
+input,
+select {
+width: 100%;
+padding: 10px;
+border: 1px solid #ddd;
+border-radius: 8px;
+margin-bottom: 15px;
+font-family: "Poppins", sans-serif;
+}
+.file-upload-container {
+display: flex;
+flex-direction: column;
+gap: 12px;
+margin-top: 15px;
+}
+.file-upload-label {
+display: inline-block;
+background: #f8f9fa;
+padding: 12px 16px;
+border-radius: 8px;
+cursor: pointer;
+border: 2px dashed #ff9933;
+text-align: center;
+color: #ff7b00;
+font-weight: 500;
+transition: all 0.2s;
+}
+.file-upload-label:hover {
+background: #fff4e6;
+border-color: #ff7b00;
+}
+.file-upload-input {
+display: none;
+}
+.file-name {
+font-size: 14px;
+color: #666;
+min-height: 18px;
+font-style: italic;
+}
+.btn {
+background: #ff7b00;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer;
+font-weight: 500;
+font-family: "Poppins", sans-serif;
+transition: background 0.2s;
+white-space: nowrap;
+}
+.btn:hover {
+background: #ff9933;
+}
+.btn-danger {
+background: #dc3545;
+}
+.btn-danger:hover {
+background: #c82333;
+}
+.btn-warning {
+background: #ffc107;
+color: #212529;
+}
+.btn-warning:hover {
+background: #e0a800;
+}
+.btn-group {
+display: flex;
+gap: 16px;
+flex-wrap: wrap;
+margin-top: 25px;
+justify-content: flex-start;
+}
+.btn-group .btn {
+flex: 1;
+min-width: 150px;
+text-align: center;
+}
+.output {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 8px;
+white-space: pre-wrap;
+font-family: Consolas, monospace;
+max-height: 200px;
+overflow-y: auto;
+border: 1px solid #e9ecef;
+margin-top: 20px;
+color: #333;
+}
+.success {
+color: #28a745;
+font-weight: 600;
+}
+.warning {
+color: #ff7b00;
+}
+</style>
+</head>
+<body>
+<div class="navbar">
+<div class="navbar-left">
+<img src="/static/Nivid_old_logo_HD.png" alt="Logo" class="logo" />
+<h2>Faculty Tool Box Dashboard</h2>
+</div>
+<a href="/logout" class="logout-btn">Logout</a>
+</div>
+<div class="content">
+<div class="card">
+<h1>License Management</h1>
+<!-- Individual License Form -->
+<form id="individualForm">
+<label>Full Name</label>
+<input type="text" id="name" placeholder="Enter full name" required />
+<label>Role</label>
+<select id="role">
+<option value="student">Student</option>
+<option value="teacher">Teacher</option>
+</select>
+<label>Email (Gmail only)</label>
+<input type="email" id="email" placeholder="xyz@gmail.com" required />
+<label>College Name</label>
+<input
+type="text"
+id="college"
+placeholder="Enter college name"
+required
+/>
+<label>Expiry Date (YYYY-MM-DD) — Required</label>
+<input type="text" id="expiry_date" placeholder="e.g. 2026-12-31" required />
+<button type="submit" class="btn">Generate License</button>
+</form>
+
+<!-- CSV Upload Section -->
+<div style="margin-top: 25px; padding-top: 20px; border-top: 1px solid #eee;">
+<h3>Generate Licenses from CSV</h3>
+<p style="font-size: 14px; color: #666; margin-bottom: 10px">
+Required columns:
+<strong>name, role, email, college_name, expiry_date</strong><br>
+(<code>role</code> must be <code>student</code> or <code>teacher</code>, <code>email</code> must end with @gmail.com)
+</p>
+<div class="file-upload-container">
+<label for="csvFile" class="file-upload-label">📁 Choose CSV File</label>
+<input type="file" id="csvFile" class="file-upload-input" accept=".csv" />
+<div class="file-name" id="fileName">No file selected</div>
+<button type="button" class="btn" id="csvBtn">Upload & Generate</button>
+</div>
+
+<!-- ➕ NEW: Sample CSV Download Button -->
+<div style="margin-top: 15px;">
+  <a href="/download/sample_csv" class="btn" style="background: #28a745; color: white; text-decoration: none; display: inline-block; padding: 10px 16px;">
+    📥 Download Sample CSV
+  </a>
+  <p style="font-size: 13px; color: #666; margin-top: 8px;">
+    Use this file as a template. Fill your data and re-upload.
+  </p>
+</div>
+
+</div>
+
+<!-- Action Buttons -->
+<div class="btn-group">
+<button type="button" class="btn btn-danger" id="clearBtn">Clear Form</button>
+<button type="button" class="btn btn-warning" id="viewAllBtn">View All Licenses</button>
+</div>
+</div>
+
+<div class="card">
+<h3>License Output</h3>
+<div class="output" id="output">Generate a license to see output...</div>
+</div>
+</div>
+
+<script>
+function showOutput(text, isError = false) {
+    const output = document.getElementById("output");
+    output.textContent = text;
+    output.className = "output " + (isError ? "warning" : "success");
+}
+
+document.getElementById("individualForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = {
+        name: document.getElementById("name").value.trim(),
+        role: document.getElementById("role").value,
+        email: document.getElementById("email").value.trim(),
+        college: document.getElementById("college").value.trim(),
+        expiry_date: document.getElementById("expiry_date").value.trim()
+    };
+    if (!data.name || !data.email || !data.college || !data.expiry_date) {
+        showOutput("❌ All fields are required.", true);
+        return;
+    }
+    try {
+        const res = await fetch("/generate_license", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data),
+        });
+        const result = await res.json();
+        if (result.success) {
+            showOutput(
+                result.message +
+                "\nLicense Key: " + result.license.key +
+                "\nGenerated: " + result.license.generated_date +
+                "\nExpires: " + result.license.expires
+            );
+            document.getElementById("individualForm").reset();
+        } else {
+            let msg = result.error || "Failed to generate license.";
+            if (msg.includes("unique") || msg.includes("already exists")) {
+                alert("⚠️ " + msg);
+            }
+            showOutput("❌ " + msg, true);
+        }
+    } catch (err) {
+        showOutput("❌ Network error: " + err.message, true);
+    }
+});
+
+document.getElementById("csvBtn").addEventListener("click", async () => {
+    const fileInput = document.getElementById("csvFile");
+    const file = fileInput.files[0];
+    if (!file) {
+        alert("Please select a CSV file!");
+        return;
+    }
+    const formData = new FormData();
+    formData.append("csv_file", file);
+    try {
+        const res = await fetch("/generate_from_csv", {
+            method: "POST",
+            body: formData,
+        });
+        const result = await res.json();
+        if (result.success) {
+            showOutput(result.message);
+            document.getElementById("csvFile").value = "";
+            document.getElementById("fileName").textContent = "No file selected";
+        } else {
+            showOutput("❌ " + (result.error || "CSV upload failed"), true);
+        }
+    } catch (err) {
+        showOutput("❌ Upload error: " + err.message, true);
+    }
+});
+
+document.getElementById("clearBtn").addEventListener("click", () => {
+    document.getElementById("individualForm").reset();
+    document.getElementById("csvFile").value = "";
+    document.getElementById("fileName").textContent = "No file selected";
+    showOutput("Form cleared.");
+});
+
+document.getElementById("viewAllBtn").addEventListener("click", () => {
+    window.location.href = "/view_licenses";
+});
+
+document.getElementById("csvFile").addEventListener("change", function (e) {
+    const fileName = e.target.files[0]
+        ? e.target.files[0].name
+        : "No file selected";
+    document.getElementById("fileName").textContent = fileName;
+});
+</script>
+</body>
+</html>

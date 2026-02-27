@@ -1,0 +1,159 @@
+<!-- templates/login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Faculty Tool Box Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .login-container {
+      display: flex;
+      width: 900px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .login-left {
+      background: linear-gradient(135deg, #ff7b00, #ff9933);
+      padding: 40px 30px;
+      width: 45%;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .logo-container {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .logo-container img {
+      width: 200px;
+      height: 100px;
+      object-fit: contain;
+      border-radius: 10px;
+      border: 2px solid white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      background: white;
+      padding: 8px;
+    }
+    .login-left h1 { font-size: 26px; font-weight: 700; margin-bottom: 15px; }
+    .login-left p { font-size: 14px; line-height: 1.5; opacity: 0.9; margin-bottom: 20px; }
+    .brand-info {
+      margin-top: auto;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.3);
+    }
+    .login-right {
+      padding: 50px 45px;
+      width: 55%;
+    }
+    .form-title { font-size: 24px; font-weight: 700; color: #2d3748; margin-bottom: 8px; }
+    .form-subtitle { color: #718096; margin-bottom: 30px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; font-weight: 500; color: #4a5568; }
+    .form-group input {
+      width: 100%;
+      padding: 12px 16px;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      font-size: 14px;
+      transition: border-color 0.3s;
+    }
+    .form-group input:focus {
+      outline: none;
+      border-color: #ff7b00;
+    }
+    .login-btn {
+      width: 100%;
+      padding: 13px;
+      background: linear-gradient(135deg, #ff7b00, #ff9933);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .login-btn:hover { transform: translateY(-2px); }
+    .info-text {
+      text-align: center;
+      margin-top: 20px;
+      color: #718096;
+      font-size: 13px;
+    }
+    .info-text a {
+      color: #ff7b00;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-left">
+      <div class="logo-container">
+        <!-- ✅ Logo with rounded corners, white border, shadow -->
+        <img src="{{ url_for('static', filename='Nivid_old_logo_HD.png') }}" 
+             alt="Nivid Logo" 
+             onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"100\" viewBox=\"0 0 200 100\"><rect width=\"200\" height=\"100\" rx=\"10\" ry=\"10\" fill=\"%23ff7b00\"/></svg>
+      </div>
+      <h1>Faculty Tool Box</h1>
+      <p>Access comprehensive learning models and tools for Witness software.</p>
+      <div class="brand-info">
+        <p>© Nivid Informatics Pvt Ltd</p>
+        <p>Your gateway to mastering business process simulation.</p>
+      </div>
+    </div>
+    <div class="login-right">
+      <h2 class="form-title">Welcome Back, Admin!</h2>
+      <p class="form-subtitle">Enter your credentials to access your dashboard</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label>👤 Username</label>
+          <input type="text" id="username" placeholder="Enter username" value="nivid_admin" required />
+        </div>
+        <div class="form-group">
+          <label>🔒 Password</label>
+          <input type="password" id="password" placeholder="Enter password" value="nivid2025" required />
+        </div>
+        <button type="submit" class="login-btn">➡️ Login to Dashboard</button>
+      </form>
+      <p class="info-text">Don't have access? <a href="#">Contact nivid.co.in</a></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+
+      const res = await fetch('/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username, password })
+      });
+
+      const data = await res.json();
+      if (data.success) {
+        window.location.href = data.redirect;
+      } else {
+        alert(data.message || 'Login failed!');
+      }
+    });
+  </script>
+</body>
+</html>

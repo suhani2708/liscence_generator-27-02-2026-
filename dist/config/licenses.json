@@ -1,0 +1,422 @@
+[
+  {
+    "user_name": "jyoti more",
+    "user_email": "jyoti@gmail.com",
+    "role": "student",
+    "college_name": "SGM College",
+    "license_key": "jyotS261223-NLNT4ULE",
+    "generated_date": "2025-12-27T10:51:11.856939",
+    "expiry_date": "2026-12-23T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Aditya Joshi",
+    "user_email": "aditya.joshi@gmail.com",
+    "role": "student",
+    "college_name": "University of Mumbai",
+    "license_key": "aditS270115-KPT66AJQ",
+    "generated_date": "2025-12-27T10:51:29.052127",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Meera Desai",
+    "user_email": "meera.desai@gmail.com",
+    "role": "teacher",
+    "college_name": "IIT Bombay",
+    "license_key": "meerT270115-J8WQTP7E",
+    "generated_date": "2025-12-27T10:51:29.053551",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Vikram Singh",
+    "user_email": "vikram.singh99@gmail.com",
+    "role": "student",
+    "college_name": "Christ University",
+    "license_key": "vikrS270115-TB2A3KFE",
+    "generated_date": "2025-12-27T10:51:29.054950",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Neha Gupta",
+    "user_email": "neha.gupta22@gmail.com",
+    "role": "student",
+    "college_name": "Delhi Technological University",
+    "license_key": "nehaS270115-YR8YCNQQ",
+    "generated_date": "2025-12-27T10:51:29.056293",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Rohan Mehta",
+    "user_email": "rohan.mehta@gmail.com",
+    "role": "teacher",
+    "college_name": "SRM Institute",
+    "license_key": "rohaT270115-VB83VYZJ",
+    "generated_date": "2025-12-27T10:51:29.057593",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Anjali Rao",
+    "user_email": "anjali.rao5@gmail.com",
+    "role": "student",
+    "college_name": "Vellore Institute of Technology",
+    "license_key": "anjaS270115-ZDYFSMWS",
+    "generated_date": "2025-12-27T10:51:29.059352",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Karan Verma",
+    "user_email": "karan.verma@gmail.com",
+    "role": "student",
+    "college_name": "Amity University",
+    "license_key": "karaS270115-5PY4LSU9",
+    "generated_date": "2025-12-27T10:51:29.061048",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Sneha Reddy",
+    "user_email": "sneha.reddy@gmail.com",
+    "role": "teacher",
+    "college_name": "Osmania University",
+    "license_key": "snehT270115-UD8NQNYC",
+    "generated_date": "2025-12-27T10:51:29.062668",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Arjun Nair",
+    "user_email": "arjun.nair@gmail.com",
+    "role": "student",
+    "college_name": "Manipal Academy",
+    "license_key": "arjuS270115-6T3SRCWW",
+    "generated_date": "2025-12-27T10:51:29.064796",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Pooja Malhotra",
+    "user_email": "pooja.malhotra@gmail.com",
+    "role": "student",
+    "college_name": "Jadavpur University",
+    "license_key": "poojS270115-RZEJRK6N",
+    "generated_date": "2025-12-27T10:51:29.066429",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Siddharth Iyer",
+    "user_email": "siddharth.iyer@gmail.com",
+    "role": "teacher",
+    "college_name": "NIT Trichy",
+    "license_key": "siddT270115-9GRH36R8",
+    "generated_date": "2025-12-27T10:51:29.067661",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Divya Menon",
+    "user_email": "divya.menon@gmail.com",
+    "role": "student",
+    "college_name": "Cochin University",
+    "license_key": "divyS270115-R83F2H78",
+    "generated_date": "2025-12-27T10:51:29.068995",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Rajesh Kumar",
+    "user_email": "rajesh.kumar@gmail.com",
+    "role": "student",
+    "college_name": "Aligarh Muslim University",
+    "license_key": "rajeS270115-JF3PTS6C",
+    "generated_date": "2025-12-27T10:51:29.070427",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Swati Choudhary",
+    "user_email": "swati.choudhary@gmail.com",
+    "role": "teacher",
+    "college_name": "Banaras Hindu University",
+    "license_key": "swatT270115-NLR7WRPR",
+    "generated_date": "2025-12-27T10:51:29.071763",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Manoj Tiwari",
+    "user_email": "manoj.tiwari@gmail.com",
+    "role": "student",
+    "college_name": "Jamia Millia Islamia",
+    "license_key": "manoS270115-5ZTW66D6",
+    "generated_date": "2025-12-27T10:51:29.073037",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Akansha Jagtap",
+    "user_email": "akansha@gmail.com",
+    "role": "student",
+    "college_name": "cambridge college",
+    "license_key": "akanS260323-XY29NWKM",
+    "generated_date": "2026-02-21T13:02:28.935071",
+    "expiry_date": "2026-03-23T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Anish Yadav",
+    "user_email": "anish@gmail.com",
+    "role": "teacher",
+    "college_name": "cambridge College",
+    "license_key": "anisT260422-WUL3CD7X",
+    "generated_date": "2026-02-21T14:51:17.348722",
+    "expiry_date": "2026-04-22T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "raj chavan",
+    "user_email": "raj@gmail.com",
+    "role": "teacher",
+    "college_name": "yashoda",
+    "license_key": "rajxT260423-UVH6DX9D",
+    "generated_date": "2026-02-24T12:20:05.526653",
+    "expiry_date": "2026-04-23T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "radha jagtap",
+    "user_email": "radha@gmail.com",
+    "role": "student",
+    "college_name": "yc college",
+    "license_key": "radhS260223-PCJLXZAM",
+    "generated_date": "2026-02-24T18:24:28.296766",
+    "expiry_date": "2026-02-23T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "rakesh bapat",
+    "user_email": "rakesh@gmail.com",
+    "role": "teacher",
+    "college_name": "zp college",
+    "license_key": "rakeT260225-CLDCLW2S",
+    "generated_date": "2026-02-25T11:25:49.495111",
+    "expiry_date": "2026-02-25T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "rutika khabale",
+    "user_email": "rutika@proton.me",
+    "role": "student",
+    "college_name": "shivaji college",
+    "license_key": "rutiS240514-T9LWPAQM",
+    "generated_date": "2026-02-27T16:53:48.116334",
+    "expiry_date": "2024-05-14T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Aarav Kulkarni",
+    "user_email": "aarav.kulkarni@yahoo.com",
+    "role": "student",
+    "college_name": "MIT Academy of Engineering",
+    "license_key": "aaraS260531-M94EKT4R",
+    "generated_date": "2026-02-27T17:08:34.835153",
+    "expiry_date": "2026-05-31T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Riya Sharma",
+    "user_email": "riya.sharma@outlook.com",
+    "role": "student",
+    "college_name": "College of Engineering Pune",
+    "license_key": "riyaS260615-JN6EXW2D",
+    "generated_date": "2026-02-27T17:08:34.839490",
+    "expiry_date": "2026-06-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Aditya Patil",
+    "user_email": "aditya.patil@gmail.com",
+    "role": "student",
+    "college_name": "Vishwakarma Institute of Technology",
+    "license_key": "aditS251220-ZQC87PHJ",
+    "generated_date": "2026-02-27T17:08:34.840653",
+    "expiry_date": "2025-12-20T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Snehal Deshmukh",
+    "user_email": "snehal.deshmukh@rediffmail.com",
+    "role": "student",
+    "college_name": "Pune Institute of Computer Technology",
+    "license_key": "snehS260810-Y4D5W7AC",
+    "generated_date": "2026-02-27T17:08:34.842787",
+    "expiry_date": "2026-08-10T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Omkar Jadhav",
+    "user_email": "omkar.jadhav@proton.me",
+    "role": "student",
+    "college_name": "Dr. D.Y. Patil Institute of Technology",
+    "license_key": "omkaS260430-VAKSUWDX",
+    "generated_date": "2026-02-27T17:08:34.845968",
+    "expiry_date": "2026-04-30T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Tanvi More",
+    "user_email": "tanvi.more@yahoo.co.in",
+    "role": "student",
+    "college_name": "Cummins College of Engineering",
+    "license_key": "tanvS251115-3VZJ2ZDY",
+    "generated_date": "2026-02-27T17:08:34.847983",
+    "expiry_date": "2025-11-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Vedant Joshi",
+    "user_email": "vedant.joshi@hotmail.com",
+    "role": "student",
+    "college_name": "Bharati Vidyapeeth University",
+    "license_key": "vedaS260710-UAFJR47Q",
+    "generated_date": "2026-02-27T17:08:34.849998",
+    "expiry_date": "2026-07-10T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Sakshi Gupta",
+    "user_email": "sakshi.gupta@zoho.com",
+    "role": "student",
+    "college_name": "Modern College of Engineering",
+    "license_key": "saksS270115-VB3K454Q",
+    "generated_date": "2026-02-27T17:08:34.854033",
+    "expiry_date": "2027-01-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Yash Mehta",
+    "user_email": "yash.mehta@icloud.com",
+    "role": "student",
+    "college_name": "Dnyanganga College of Engineering",
+    "license_key": "yashS261031-SRH694FL",
+    "generated_date": "2026-02-27T17:08:34.856049",
+    "expiry_date": "2026-10-31T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Neha Chavan",
+    "user_email": "neha.chavan@gmail.com",
+    "role": "student",
+    "college_name": "Symbiosis Institute of Technology",
+    "license_key": "nehaS260920-J8BTEQ7Z",
+    "generated_date": "2026-02-27T17:08:34.858061",
+    "expiry_date": "2026-09-20T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Dr. Amit Kulshreshtha",
+    "user_email": "amit.kulshreshtha@yahoo.com",
+    "role": "teacher",
+    "college_name": "MIT Academy of Engineering",
+    "license_key": "amitT270331-5SYW575P",
+    "generated_date": "2026-02-27T17:08:34.860072",
+    "expiry_date": "2027-03-31T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Prof. Meera Iyer",
+    "user_email": "meera.iyer@outlook.com",
+    "role": "teacher",
+    "college_name": "College of Engineering Pune",
+    "license_key": "meerT270630-D7UCQAWA",
+    "generated_date": "2026-02-27T17:08:34.862080",
+    "expiry_date": "2027-06-30T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Dr. Rajesh Nair",
+    "user_email": "rajesh.nair@proton.me",
+    "role": "teacher",
+    "college_name": "Vishwakarma Institute of Technology",
+    "license_key": "rajeT280220-FN9N7RWT",
+    "generated_date": "2026-02-27T17:08:34.862080",
+    "expiry_date": "2028-02-20T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Prof. Kavita Rao",
+    "user_email": "kavita.rao@rediffmail.com",
+    "role": "teacher",
+    "college_name": "Pune Institute of Computer Technology",
+    "license_key": "kaviT261231-D7BS6924",
+    "generated_date": "2026-02-27T17:08:34.864089",
+    "expiry_date": "2026-12-31T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Dr. Sandeep Verma",
+    "user_email": "sandeep.verma@gmail.com",
+    "role": "teacher",
+    "college_name": "Dr. D.Y. Patil Institute of Technology",
+    "license_key": "sandT280430-XH43V7ZT",
+    "generated_date": "2026-02-27T17:08:34.866102",
+    "expiry_date": "2028-04-30T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Prof. Anjali Menon",
+    "user_email": "anjali.menon@yahoo.com",
+    "role": "teacher",
+    "college_name": "Cummins College of Engineering",
+    "license_key": "anjaT271115-CTDKWBP9",
+    "generated_date": "2026-02-27T17:08:34.866102",
+    "expiry_date": "2027-11-15T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Dr. Prakash Singh",
+    "user_email": "prakash.singh@hotmail.com",
+    "role": "teacher",
+    "college_name": "Bharati Vidyapeeth University",
+    "license_key": "prakT260725-3PLJVMZM",
+    "generated_date": "2026-02-27T17:08:34.869257",
+    "expiry_date": "2026-07-25T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Prof. Nitin Desai",
+    "user_email": "nitin.desai@zoho.com",
+    "role": "teacher",
+    "college_name": "Modern College of Engineering",
+    "license_key": "nitiT280510-EG24N7UM",
+    "generated_date": "2026-02-27T17:08:34.869257",
+    "expiry_date": "2028-05-10T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Dr. Shweta Kapoor",
+    "user_email": "shweta.kapoor@outlook.com",
+    "role": "teacher",
+    "college_name": "Dnyanganga College of Engineering",
+    "license_key": "shweT271031-J4M696N2",
+    "generated_date": "2026-02-27T17:08:34.872548",
+    "expiry_date": "2027-10-31T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Prof. Rohit Bansal",
+    "user_email": "rohit.bansal@gmail.com",
+    "role": "teacher",
+    "college_name": "Symbiosis Institute of Technology",
+    "license_key": "rohiT270815-AG49VEAZ",
+    "generated_date": "2026-02-27T17:08:34.875692",
+    "expiry_date": "2027-08-15T00:00:00",
+    "status": "active"
+  }
+]

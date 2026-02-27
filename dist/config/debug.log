@@ -1,0 +1,258 @@
+2025-12-27 10:43:04,573 [INFO] 🚀 Application starting...
+2025-12-27 10:43:04,574 [INFO] Templates folder: C:\Users\Jyoti\AppData\Local\Temp\_MEI52362\templates
+2025-12-27 10:43:04,574 [INFO] Static folder: C:\Users\Jyoti\AppData\Local\Temp\_MEI52362\static
+2025-12-27 10:43:04,588 [INFO] 🚀 Starting application...
+2025-12-27 10:43:04,686 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-27 10:43:04,686 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-27 10:43:04,701 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:04] "GET / HTTP/1.1" 200 -
+2025-12-27 10:43:04,702 [INFO] ✅ Flask ready. Launching GUI...
+2025-12-27 10:43:05,004 [INFO] Trying GUI backend: edgechromium
+2025-12-27 10:43:08,086 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:08] "GET / HTTP/1.1" 200 -
+2025-12-27 10:43:08,175 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:08] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2025-12-27 10:43:09,196 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-27 10:43:11,130 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:11] "POST /login HTTP/1.1" 200 -
+2025-12-27 10:43:11,172 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:11] "GET /dashboard HTTP/1.1" 200 -
+2025-12-27 10:43:11,209 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:11] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2025-12-27 10:43:14,063 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:14] "GET /view_licenses HTTP/1.1" 200 -
+2025-12-27 10:43:16,256 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:16] "GET /dashboard HTTP/1.1" 200 -
+2025-12-27 10:43:16,308 [INFO] 127.0.0.1 - - [27/Dec/2025 10:43:16] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2025-12-27 10:51:11,862 [INFO] 127.0.0.1 - - [27/Dec/2025 10:51:11] "POST /generate_license HTTP/1.1" 200 -
+2025-12-27 10:51:14,715 [INFO] 127.0.0.1 - - [27/Dec/2025 10:51:14] "GET /view_licenses HTTP/1.1" 200 -
+2025-12-27 10:51:17,753 [INFO] 127.0.0.1 - - [27/Dec/2025 10:51:17] "GET /dashboard HTTP/1.1" 200 -
+2025-12-27 10:51:17,793 [INFO] 127.0.0.1 - - [27/Dec/2025 10:51:17] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2025-12-27 10:51:29,076 [INFO] 127.0.0.1 - - [27/Dec/2025 10:51:29] "POST /generate_from_csv HTTP/1.1" 200 -
+2025-12-27 10:51:31,178 [INFO] 127.0.0.1 - - [27/Dec/2025 10:51:31] "GET /download/sample_csv HTTP/1.1" 200 -
+2025-12-27 16:19:55,145 [INFO] 🚀 Application starting...
+2025-12-27 16:19:55,146 [INFO] Templates folder: C:\Users\Jyoti\AppData\Local\Temp\_MEI149322\templates
+2025-12-27 16:19:55,147 [INFO] Static folder: C:\Users\Jyoti\AppData\Local\Temp\_MEI149322\static
+2025-12-27 16:19:55,157 [INFO] 🚀 Starting application...
+2025-12-27 16:19:55,248 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-27 16:19:55,248 [INFO] [33mPress CTRL+C to quit[0m
+2025-12-27 16:19:55,769 [INFO] 127.0.0.1 - - [27/Dec/2025 16:19:55] "GET / HTTP/1.1" 200 -
+2025-12-27 16:19:55,771 [INFO] ✅ Flask ready. Launching GUI...
+2025-12-27 16:19:56,072 [INFO] Trying GUI backend: edgechromium
+2025-12-27 16:20:00,041 [INFO] 127.0.0.1 - - [27/Dec/2025 16:20:00] "GET / HTTP/1.1" 200 -
+2025-12-27 16:20:00,130 [INFO] 127.0.0.1 - - [27/Dec/2025 16:20:00] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2025-12-27 16:20:00,728 [INFO] 127.0.0.1 - - [27/Dec/2025 16:20:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-27 16:21:54,524 [INFO] 127.0.0.1 - - [27/Dec/2025 16:21:54] "POST /login HTTP/1.1" 200 -
+2025-12-27 16:21:54,578 [INFO] 127.0.0.1 - - [27/Dec/2025 16:21:54] "GET /dashboard HTTP/1.1" 200 -
+2025-12-27 16:21:54,615 [INFO] 127.0.0.1 - - [27/Dec/2025 16:21:54] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2025-12-27 16:31:22,488 [INFO] 127.0.0.1 - - [27/Dec/2025 16:31:22] "GET /download/sample_csv HTTP/1.1" 200 -
+2025-12-27 16:37:54,024 [INFO] 127.0.0.1 - - [27/Dec/2025 16:37:54] "GET /view_licenses HTTP/1.1" 200 -
+2025-12-27 16:39:38,134 [INFO] Downloaded CSV: C:\Users\Jyoti\Downloads\nivid_licenses.csv
+2025-12-27 16:39:38,167 [INFO] 127.0.0.1 - - [27/Dec/2025 16:39:38] "GET /download/csv HTTP/1.1" 200 -
+2025-12-27 17:20:39,750 [INFO] 127.0.0.1 - - [27/Dec/2025 17:20:39] "GET /dashboard HTTP/1.1" 200 -
+2025-12-27 17:20:39,800 [INFO] 127.0.0.1 - - [27/Dec/2025 17:20:39] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 13:01:01,667 [INFO] 🚀 Application starting...
+2026-02-21 13:01:01,667 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI283482\templates
+2026-02-21 13:01:01,667 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI283482\static
+2026-02-21 13:01:01,671 [INFO] 🚀 Starting application...
+2026-02-21 13:01:01,710 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-21 13:01:01,711 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-21 13:01:02,213 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:02] "GET / HTTP/1.1" 200 -
+2026-02-21 13:01:02,214 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-21 13:01:02,516 [INFO] Trying GUI backend: edgechromium
+2026-02-21 13:01:05,822 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:05] "GET / HTTP/1.1" 200 -
+2026-02-21 13:01:05,903 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:05] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-21 13:01:08,395 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-21 13:01:10,343 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:10] "POST /login HTTP/1.1" 200 -
+2026-02-21 13:01:10,357 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:10] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 13:01:10,379 [INFO] 127.0.0.1 - - [21/Feb/2026 13:01:10] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 13:02:28,943 [INFO] 127.0.0.1 - - [21/Feb/2026 13:02:28] "POST /generate_license HTTP/1.1" 200 -
+2026-02-21 13:02:33,473 [INFO] 127.0.0.1 - - [21/Feb/2026 13:02:33] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-21 14:50:01,234 [INFO] 🚀 Application starting...
+2026-02-21 14:50:01,235 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI193282\templates
+2026-02-21 14:50:01,235 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI193282\static
+2026-02-21 14:50:01,239 [INFO] 🚀 Starting application...
+2026-02-21 14:50:01,286 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-21 14:50:01,286 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-21 14:50:01,810 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:01] "GET / HTTP/1.1" 200 -
+2026-02-21 14:50:01,811 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-21 14:50:02,113 [INFO] Trying GUI backend: edgechromium
+2026-02-21 14:50:05,392 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:05] "GET / HTTP/1.1" 200 -
+2026-02-21 14:50:05,497 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:05] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-21 14:50:08,131 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-21 14:50:10,241 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:10] "POST /login HTTP/1.1" 200 -
+2026-02-21 14:50:10,276 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:10] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 14:50:10,308 [INFO] 127.0.0.1 - - [21/Feb/2026 14:50:10] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 14:51:04,463 [INFO] 127.0.0.1 - - [21/Feb/2026 14:51:04] "[31m[1mPOST /generate_license HTTP/1.1[0m" 400 -
+2026-02-21 14:51:17,361 [INFO] 127.0.0.1 - - [21/Feb/2026 14:51:17] "POST /generate_license HTTP/1.1" 200 -
+2026-02-21 14:51:21,566 [INFO] 127.0.0.1 - - [21/Feb/2026 14:51:21] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-21 14:51:38,437 [INFO] Downloaded CSV: C:\Users\91909\Downloads\nivid_licenses(2).csv
+2026-02-21 14:51:38,469 [INFO] 127.0.0.1 - - [21/Feb/2026 14:51:38] "GET /download/csv HTTP/1.1" 200 -
+2026-02-21 14:54:00,581 [INFO] 127.0.0.1 - - [21/Feb/2026 14:54:00] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 14:54:00,615 [INFO] 127.0.0.1 - - [21/Feb/2026 14:54:00] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:16:42,258 [INFO] 127.0.0.1 - - [21/Feb/2026 15:16:42] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:16:45,413 [INFO] 127.0.0.1 - - [21/Feb/2026 15:16:45] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:16:54,800 [INFO] 127.0.0.1 - - [21/Feb/2026 15:16:54] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:16:58,567 [INFO] 127.0.0.1 - - [21/Feb/2026 15:16:58] "GET /download/sample_csv HTTP/1.1" 200 -
+2026-02-21 15:17:05,449 [INFO] 127.0.0.1 - - [21/Feb/2026 15:17:05] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-21 15:17:12,875 [INFO] 127.0.0.1 - - [21/Feb/2026 15:17:12] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 15:17:12,910 [INFO] 127.0.0.1 - - [21/Feb/2026 15:17:12] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:20:34,960 [INFO] 127.0.0.1 - - [21/Feb/2026 15:20:34] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:20:47,244 [INFO] 127.0.0.1 - - [21/Feb/2026 15:20:47] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:22:42,185 [INFO] 127.0.0.1 - - [21/Feb/2026 15:22:42] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:25:07,238 [INFO] 127.0.0.1 - - [21/Feb/2026 15:25:07] "GET /download/sample_csv HTTP/1.1" 200 -
+2026-02-21 15:30:44,199 [INFO] 127.0.0.1 - - [21/Feb/2026 15:30:44] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:30:46,295 [INFO] 127.0.0.1 - - [21/Feb/2026 15:30:46] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:30:53,071 [INFO] 127.0.0.1 - - [21/Feb/2026 15:30:53] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:30:53,292 [INFO] 127.0.0.1 - - [21/Feb/2026 15:30:53] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:34:39,294 [INFO] 127.0.0.1 - - [21/Feb/2026 15:34:39] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-21 15:34:39,324 [INFO] 127.0.0.1 - - [21/Feb/2026 15:34:39] "GET / HTTP/1.1" 200 -
+2026-02-21 15:34:39,361 [INFO] 127.0.0.1 - - [21/Feb/2026 15:34:39] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:37:35,554 [INFO] 127.0.0.1 - - [21/Feb/2026 15:37:35] "POST /login HTTP/1.1" 200 -
+2026-02-21 15:37:35,602 [INFO] 127.0.0.1 - - [21/Feb/2026 15:37:35] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 15:37:35,649 [INFO] 127.0.0.1 - - [21/Feb/2026 15:37:35] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:37:59,654 [INFO] 127.0.0.1 - - [21/Feb/2026 15:37:59] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-21 15:38:08,558 [INFO] 127.0.0.1 - - [21/Feb/2026 15:38:08] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 15:38:08,590 [INFO] 127.0.0.1 - - [21/Feb/2026 15:38:08] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:38:17,154 [INFO] 127.0.0.1 - - [21/Feb/2026 15:38:17] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:41:23,600 [INFO] 127.0.0.1 - - [21/Feb/2026 15:41:23] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:42:31,877 [INFO] 127.0.0.1 - - [21/Feb/2026 15:42:31] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:45:06,043 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:06] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:45:07,635 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:07] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-21 15:45:09,659 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:09] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-02-21 15:45:09,673 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:09] "GET / HTTP/1.1" 200 -
+2026-02-21 15:45:09,719 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:09] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:45:11,432 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:11] "POST /login HTTP/1.1" 200 -
+2026-02-21 15:45:11,444 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:11] "GET /dashboard HTTP/1.1" 200 -
+2026-02-21 15:45:11,469 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:11] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-21 15:45:22,104 [INFO] 127.0.0.1 - - [21/Feb/2026 15:45:22] "[31m[1mPOST /generate_from_csv HTTP/1.1[0m" 400 -
+2026-02-23 12:42:51,559 [INFO] 🚀 Application starting...
+2026-02-23 12:42:51,559 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI306202\templates
+2026-02-23 12:42:51,559 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI306202\static
+2026-02-23 12:42:51,569 [INFO] 🚀 Starting application...
+2026-02-23 12:42:51,646 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 12:42:51,647 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-23 12:42:52,158 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:52] "GET / HTTP/1.1" 200 -
+2026-02-23 12:42:52,160 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-23 12:42:52,462 [INFO] Trying GUI backend: edgechromium
+2026-02-23 12:42:55,483 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:55] "GET / HTTP/1.1" 200 -
+2026-02-23 12:42:55,594 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:55] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-23 12:42:55,775 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-23 12:42:58,232 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:58] "POST /login HTTP/1.1" 200 -
+2026-02-23 12:42:58,269 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:58] "GET /dashboard HTTP/1.1" 200 -
+2026-02-23 12:42:58,292 [INFO] 127.0.0.1 - - [23/Feb/2026 12:42:58] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-24 12:18:15,234 [INFO] 🚀 Application starting...
+2026-02-24 12:18:15,234 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI331802\templates
+2026-02-24 12:18:15,234 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI331802\static
+2026-02-24 12:18:15,240 [INFO] 🚀 Starting application...
+2026-02-24 12:18:15,287 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-24 12:18:15,287 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-24 12:18:15,810 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:15] "GET / HTTP/1.1" 200 -
+2026-02-24 12:18:15,811 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-24 12:18:16,112 [INFO] Trying GUI backend: edgechromium
+2026-02-24 12:18:18,377 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:18] "GET / HTTP/1.1" 200 -
+2026-02-24 12:18:18,525 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:18] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-24 12:18:18,843 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-24 12:18:21,022 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:21] "POST /login HTTP/1.1" 200 -
+2026-02-24 12:18:21,044 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:21] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 12:18:21,069 [INFO] 127.0.0.1 - - [24/Feb/2026 12:18:21] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-24 12:19:42,893 [INFO] 127.0.0.1 - - [24/Feb/2026 12:19:42] "[31m[1mPOST /generate_license HTTP/1.1[0m" 400 -
+2026-02-24 12:20:05,540 [INFO] 127.0.0.1 - - [24/Feb/2026 12:20:05] "POST /generate_license HTTP/1.1" 200 -
+2026-02-24 12:20:08,264 [INFO] 127.0.0.1 - - [24/Feb/2026 12:20:08] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-24 18:23:35,067 [INFO] 127.0.0.1 - - [24/Feb/2026 18:23:35] "GET /dashboard HTTP/1.1" 200 -
+2026-02-24 18:23:35,156 [INFO] 127.0.0.1 - - [24/Feb/2026 18:23:35] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-24 18:24:28,319 [INFO] 127.0.0.1 - - [24/Feb/2026 18:24:28] "POST /generate_license HTTP/1.1" 200 -
+2026-02-24 18:24:31,698 [INFO] 127.0.0.1 - - [24/Feb/2026 18:24:31] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-25 11:22:31,929 [INFO] 🚀 Application starting...
+2026-02-25 11:22:31,930 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI232002\templates
+2026-02-25 11:22:31,930 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI232002\static
+2026-02-25 11:22:31,938 [INFO] 🚀 Starting application...
+2026-02-25 11:22:31,989 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-25 11:22:31,989 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-25 11:22:32,512 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:32] "GET / HTTP/1.1" 200 -
+2026-02-25 11:22:32,514 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-25 11:22:32,816 [INFO] Trying GUI backend: edgechromium
+2026-02-25 11:22:35,072 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:35] "GET / HTTP/1.1" 200 -
+2026-02-25 11:22:35,219 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:35] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-25 11:22:35,594 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-25 11:22:37,549 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:37] "POST /login HTTP/1.1" 200 -
+2026-02-25 11:22:37,583 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:37] "GET /dashboard HTTP/1.1" 200 -
+2026-02-25 11:22:37,621 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:37] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-25 11:22:43,401 [INFO] 127.0.0.1 - - [25/Feb/2026 11:22:43] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-25 11:24:57,606 [INFO] 127.0.0.1 - - [25/Feb/2026 11:24:57] "GET /dashboard HTTP/1.1" 200 -
+2026-02-25 11:24:57,658 [INFO] 127.0.0.1 - - [25/Feb/2026 11:24:57] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-25 11:25:49,520 [INFO] 127.0.0.1 - - [25/Feb/2026 11:25:49] "POST /generate_license HTTP/1.1" 200 -
+2026-02-25 11:25:52,258 [INFO] 127.0.0.1 - - [25/Feb/2026 11:25:52] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-27 14:56:49,712 [INFO] 🚀 Application starting...
+2026-02-27 14:56:49,713 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI226922\templates
+2026-02-27 14:56:49,713 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI226922\static
+2026-02-27 14:56:49,719 [INFO] 🚀 Starting application...
+2026-02-27 14:56:49,766 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-27 14:56:49,766 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-27 14:56:50,275 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:50] "GET / HTTP/1.1" 200 -
+2026-02-27 14:56:50,277 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-27 14:56:50,579 [INFO] Trying GUI backend: edgechromium
+2026-02-27 14:56:53,687 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:53] "GET / HTTP/1.1" 200 -
+2026-02-27 14:56:53,810 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:53] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-27 14:56:53,985 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-27 14:56:58,575 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:58] "POST /login HTTP/1.1" 200 -
+2026-02-27 14:56:58,600 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:58] "GET /dashboard HTTP/1.1" 200 -
+2026-02-27 14:56:58,631 [INFO] 127.0.0.1 - - [27/Feb/2026 14:56:58] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-27 16:31:55,590 [INFO] 🚀 Application starting...
+2026-02-27 16:31:55,590 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI365562\templates
+2026-02-27 16:31:55,591 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI365562\static
+2026-02-27 16:31:55,594 [INFO] 🚀 Starting application...
+2026-02-27 16:31:55,627 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-27 16:31:55,627 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-27 16:31:56,132 [INFO] 127.0.0.1 - - [27/Feb/2026 16:31:56] "GET / HTTP/1.1" 200 -
+2026-02-27 16:31:56,133 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-27 16:31:56,434 [INFO] Trying GUI backend: edgechromium
+2026-02-27 16:31:58,435 [INFO] 127.0.0.1 - - [27/Feb/2026 16:31:58] "GET / HTTP/1.1" 200 -
+2026-02-27 16:31:58,531 [INFO] 127.0.0.1 - - [27/Feb/2026 16:31:58] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-27 16:31:58,731 [INFO] 127.0.0.1 - - [27/Feb/2026 16:31:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-27 16:52:32,284 [INFO] 🚀 Application starting...
+2026-02-27 16:52:32,284 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI270002\templates
+2026-02-27 16:52:32,284 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI270002\static
+2026-02-27 16:52:32,289 [INFO] 🚀 Starting application...
+2026-02-27 16:52:32,314 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-27 16:52:32,314 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-27 16:52:32,815 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:32] "GET / HTTP/1.1" 200 -
+2026-02-27 16:52:32,815 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-27 16:52:33,121 [INFO] Trying GUI backend: edgechromium
+2026-02-27 16:52:35,696 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:35] "GET / HTTP/1.1" 200 -
+2026-02-27 16:52:35,823 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:35] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-27 16:52:36,403 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-27 16:52:39,054 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:39] "POST /login HTTP/1.1" 200 -
+2026-02-27 16:52:39,084 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:39] "GET /dashboard HTTP/1.1" 200 -
+2026-02-27 16:52:39,130 [INFO] 127.0.0.1 - - [27/Feb/2026 16:52:39] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-27 16:53:48,123 [INFO] 127.0.0.1 - - [27/Feb/2026 16:53:48] "POST /generate_license HTTP/1.1" 200 -
+2026-02-27 16:53:54,547 [INFO] 127.0.0.1 - - [27/Feb/2026 16:53:54] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-27 16:54:11,289 [INFO] 127.0.0.1 - - [27/Feb/2026 16:54:11] "GET /dashboard HTTP/1.1" 200 -
+2026-02-27 16:54:11,331 [INFO] 127.0.0.1 - - [27/Feb/2026 16:54:11] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-27 16:58:31,664 [ERROR] CSV processing error
+Traceback (most recent call last):
+  File "WORKING_LICENSE_GENERATOR.py", line 347, in generate_from_csv
+NameError: name 'is_valid_gmail' is not defined
+2026-02-27 16:58:31,673 [INFO] 127.0.0.1 - - [27/Feb/2026 16:58:31] "[35m[1mPOST /generate_from_csv HTTP/1.1[0m" 500 -
+2026-02-27 17:08:16,491 [INFO] 🚀 Application starting...
+2026-02-27 17:08:16,491 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI305162\templates
+2026-02-27 17:08:16,491 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI305162\static
+2026-02-27 17:08:16,497 [INFO] 🚀 Starting application...
+2026-02-27 17:08:16,517 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-27 17:08:16,517 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-27 17:08:17,039 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:17] "GET / HTTP/1.1" 200 -
+2026-02-27 17:08:17,041 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-27 17:08:17,349 [INFO] Trying GUI backend: edgechromium
+2026-02-27 17:08:19,654 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:19] "GET / HTTP/1.1" 200 -
+2026-02-27 17:08:19,792 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:19] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-27 17:08:20,140 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-27 17:08:23,933 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:23] "POST /login HTTP/1.1" 200 -
+2026-02-27 17:08:23,973 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:23] "GET /dashboard HTTP/1.1" 200 -
+2026-02-27 17:08:24,009 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:24] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-27 17:08:34,877 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:34] "POST /generate_from_csv HTTP/1.1" 200 -
+2026-02-27 17:08:39,342 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:39] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-27 17:09:51,046 [INFO] Downloaded CSV: C:\Users\91909\Downloads\nivid_licenses(4).csv
+2026-02-27 17:09:51,072 [INFO] 127.0.0.1 - - [27/Feb/2026 17:09:51] "GET /download/csv HTTP/1.1" 200 -

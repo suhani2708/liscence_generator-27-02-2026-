@@ -1,0 +1,82 @@
+<!-- templates/view_licenses.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>All Licenses</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: #f9f9f9; color: #333; padding: 20px; line-height: 1.6; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 30px; padding-top: 60px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); position: relative; }
+        .back-link { position: absolute; top: 20px; right: 20px; color: #ff7b00; text-decoration: none; font-weight: 600; font-size: 14px; display: flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 6px; transition: background 0.2s; z-index: 10; }
+        .back-link:hover { background: #fff4e6; text-decoration: none; }
+        .actions { text-align: center; margin-bottom: 20px; }
+        .btn { padding: 8px 16px; margin: 0 8px; border: none; border-radius: 64px; font-weight: 600; cursor: pointer; font-size: 14px; text-decoration: none; display: inline-block; }
+        .btn-download { background: #28a745; color: white; }
+        .btn-delete { background: #dc3545; color: white; }
+        .btn:hover { opacity: 0.9; }
+        h2 { color: #ff7b00; margin-bottom: 25px; text-align: center; font-size: 24px; font-weight: 600; }
+        .license-card { background: #fafafa; border-left: 4px solid #ff7b00; padding: 18px; margin-bottom: 20px; border-radius: 0 8px 8px 0; box-shadow: 0 2px 6px rgba(0,0,0,0.03); }
+        .license-card h3 { margin-bottom: 12px; color: #ff7b00; font-size: 18px; display: flex; align-items: center; gap: 8px; }
+        .license-card h3::before { content: "🔑"; }
+        .license-field { display: flex; margin-bottom: 6px; font-size: 14px; }
+        .license-field strong { min-width: 90px; color: #555; }
+        .license-key { font-family: monospace; background: #e9ecef; padding: 4px 8px; border-radius: 4px; word-break: break-all; font-size: 14px; }
+        .no-licenses { text-align: center; padding: 30px; color: #777; font-style: italic; }
+        .no-licenses::before { content: "⚠️"; display: block; font-size: 24px; margin-bottom: 10px; }
+        @media (max-width: 600px) { 
+            .container { padding-top: 50px; }
+            .license-field { flex-direction: column; }
+            .license-field strong { margin-bottom: 4px; }
+            .back-link { top: 15px; right: 15px; font-size: 13px; padding: 5px 8px; }
+            .btn { display: block; width: 80%; margin: 8px auto; }
+        }
+    </style>
+    <script>
+        function confirmDelete() {
+            if (confirm("⚠️ Are you sure? This will DELETE ALL licenses permanently!")) {
+                fetch('/delete_all_licenses', { method: 'POST' })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.success) {
+                        alert(data.message);
+                        location.reload();
+                    } else {
+                        alert('Error: ' + data.error);
+                    }
+                });
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <a href="/dashboard" class="back-link">← Back to Dashboard</a>
+        <div class="actions">
+            <a href="/download/csv" class="btn btn-download">📥 Download CSV</a>
+            <button class="btn btn-delete" onclick="confirmDelete()">🗑️ Delete All</button>
+        </div>
+        {% if not licenses %}
+            <h2>All Licenses (0) — Newest First</h2>
+            <div class="no-licenses">
+                No licenses found! Generate a license first from the dashboard.
+            </div>
+        {% else %}
+            <h2>All Licenses ({{ licenses|length }}) — Newest First</h2>
+            {% for lic in licenses | sort(attribute='generated_date', reverse=True) %}
+            <div class="license-card">
+                <h3>License</h3>
+                <div class="license-field"><strong>Name:</strong> {{ lic.user_name or 'N/A' }}</div>
+                <div class="license-field"><strong>Email:</strong> {{ lic.user_email or 'N/A' }}</div>
+                <div class="license-field"><strong>Role:</strong> {{ (lic.role or 'N/A')|title }}</div>
+                <div class="license-field"><strong>College:</strong> {{ lic.college_name or 'N/A' }}</div>
+                <div class="license-field"><strong>Key:</strong> <span class="license-key">{{ lic.license_key or 'N/A' }}</span></div>
+                <div class="license-field"><strong>Valid:</strong> {{ lic.generated_date[:10] }} to {{ lic.expiry_date[:10] }}</div>
+            </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</body>
+</html>
