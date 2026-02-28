@@ -256,3 +256,25 @@ NameError: name 'is_valid_gmail' is not defined
 2026-02-27 17:08:39,342 [INFO] 127.0.0.1 - - [27/Feb/2026 17:08:39] "GET /view_licenses HTTP/1.1" 200 -
 2026-02-27 17:09:51,046 [INFO] Downloaded CSV: C:\Users\91909\Downloads\nivid_licenses(4).csv
 2026-02-27 17:09:51,072 [INFO] 127.0.0.1 - - [27/Feb/2026 17:09:51] "GET /download/csv HTTP/1.1" 200 -
+2026-02-28 10:11:54,487 [INFO] 🚀 Application starting...
+2026-02-28 10:11:54,489 [INFO] Templates folder: C:\Users\91909\AppData\Local\Temp\_MEI112962\templates
+2026-02-28 10:11:54,489 [INFO] Static folder: C:\Users\91909\AppData\Local\Temp\_MEI112962\static
+2026-02-28 10:11:54,490 [INFO] 🚀 Starting application...
+2026-02-28 10:11:54,507 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-28 10:11:54,507 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-28 10:11:55,001 [INFO] 127.0.0.1 - - [28/Feb/2026 10:11:55] "GET / HTTP/1.1" 200 -
+2026-02-28 10:11:55,001 [INFO] ✅ Flask ready. Launching GUI...
+2026-02-28 10:11:55,301 [INFO] Trying GUI backend: edgechromium
+2026-02-28 10:11:56,898 [INFO] 127.0.0.1 - - [28/Feb/2026 10:11:56] "GET / HTTP/1.1" 200 -
+2026-02-28 10:11:56,957 [INFO] 127.0.0.1 - - [28/Feb/2026 10:11:56] "GET /static/Nivid_old_logo_HD.png HTTP/1.1" 200 -
+2026-02-28 10:11:57,149 [INFO] 127.0.0.1 - - [28/Feb/2026 10:11:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-28 10:12:03,485 [INFO] 127.0.0.1 - - [28/Feb/2026 10:12:03] "POST /login HTTP/1.1" 200 -
+2026-02-28 10:12:03,503 [INFO] 127.0.0.1 - - [28/Feb/2026 10:12:03] "GET /dashboard HTTP/1.1" 200 -
+2026-02-28 10:12:03,523 [INFO] 127.0.0.1 - - [28/Feb/2026 10:12:03] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
+2026-02-28 10:13:56,570 [INFO] 127.0.0.1 - - [28/Feb/2026 10:13:56] "POST /generate_license HTTP/1.1" 200 -
+2026-02-28 10:14:10,188 [INFO] 127.0.0.1 - - [28/Feb/2026 10:14:10] "GET /view_licenses HTTP/1.1" 200 -
+2026-02-28 10:19:19,116 [INFO] Downloaded CSV: C:\Users\91909\Downloads\nivid_licenses(5).csv
+2026-02-28 10:19:19,154 [INFO] 127.0.0.1 - - [28/Feb/2026 10:19:19] "GET /download/csv HTTP/1.1" 200 -
+2026-02-28 10:19:22,336 [INFO] 127.0.0.1 - - [28/Feb/2026 10:19:22] "GET /dashboard HTTP/1.1" 200 -
+2026-02-28 10:19:22,364 [INFO] 127.0.0.1 - - [28/Feb/2026 10:19:22] "[36mGET /static/Nivid_old_logo_HD.png HTTP/1.1[0m" 304 -
