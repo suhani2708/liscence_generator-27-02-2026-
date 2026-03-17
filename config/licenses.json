@@ -208,5 +208,75 @@
     "generated_date": "2026-02-27T16:42:22.770821",
     "expiry_date": "2026-03-12T00:00:00",
     "status": "active"
+  },
+  {
+    "user_name": "Shrutika Mane",
+    "user_email": "shrutika@gmail.com",
+    "role": "student",
+    "college_name": "Cambridge College",
+    "license_key": "shruS260425-EN3ERCK3",
+    "generated_date": "2026-03-16T13:59:34.720353",
+    "expiry_date": "2026-04-25T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "P25607001-SWANANDI CHANDWADKAR",
+    "user_email": "p25607001@student.nicmar.ac.in",
+    "role": "student",
+    "college_name": "NICMAR University Pune",
+    "license_key": "7001S270317-ZJWF2JS8",
+    "generated_date": "2026-03-17T10:52:15.832355",
+    "expiry_date": "2027-03-17T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "P25607002-SAMRUDDHI LAMBE",
+    "user_email": "p25607002@student.nicmar.ac.in",
+    "role": "student",
+    "college_name": "NICMAR University Pune",
+    "license_key": "7002STUS270317-JXZFDJJV",
+    "generated_date": "2026-03-17T11:13:46.878190",
+    "expiry_date": "2027-03-17T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "P25607003-SYED HAIDER",
+    "user_email": "p25607003@student.nicmar.ac.in",
+    "role": "student",
+    "college_name": "NICMAR University Pune",
+    "license_key": "7003STUS270317-FVUSPHR4",
+    "generated_date": "2026-03-17T11:31:54.436063",
+    "expiry_date": "2027-03-17T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "P25607004-MAHEEP TOOR",
+    "user_email": "p25607004@student.nicmar.ac.in",
+    "role": "student",
+    "college_name": "NICMAR University Pune",
+    "license_key": "7004STUS270317-78L5RXTA",
+    "generated_date": "2026-03-17T11:32:52.173875",
+    "expiry_date": "2027-03-17T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Avinash Dinkarrao Bagul",
+    "user_email": "abagul@nicmar.ac.in",
+    "role": "teacher",
+    "college_name": "NICMAR University Pune",
+    "license_key": "agulNICT270317-ETEB5Z53",
+    "generated_date": "2026-03-17T11:53:50.097915",
+    "expiry_date": "2027-03-17T00:00:00",
+    "status": "active"
+  },
+  {
+    "user_name": "Sudhir Uddhavrao Ambekar",
+    "user_email": "sambekar@nicmar.ac.in",
+    "role": "teacher",
+    "college_name": "NICMAR University Pune",
+    "license_key": "EKARNICT270317-NUMVN3TF",
+    "generated_date": "2026-03-17T12:10:11.235326",
+    "expiry_date": "2027-03-17T00:00:00",
+    "status": "active"
   }
 ]

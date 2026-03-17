@@ -173,14 +173,22 @@ def generate_uppercase_signature(payload: str) -> str:
     return ''.join(reversed(chars))
 
 def secure_login_key(name: str, email: str, role: str, college: str, expiry_date: str) -> str:
-    """Generate secure 20-char login key: anshT251226-UFBUGLGZ"""
-    email_local = email.split('@')[0].lower()
-    email_prefix = (email_local[:4].ljust(4, 'x'))[:4]
+    email_clean = email.strip().lower()
     role_code = 'T' if 'teacher' in role.lower() else 'S'
     exp_short = datetime.fromisoformat(expiry_date).strftime('%y%m%d')
-    payload = f"{email_prefix}{role_code}{exp_short}"
-    signature = generate_uppercase_signature(payload)
-    return f"{payload}-{signature}"
+
+    # ✅ पूर्ण email HMAC ला
+    payload_for_hmac = f"{email_clean}|{role_code}|{exp_short}"
+    signature = generate_uppercase_signature(payload_for_hmac)
+
+    # ✅ domain part ADD केला — हेच missing होतं!
+    local = email_clean.split('@')[0]         # p25702019
+    domain = email_clean.split('@')[1]        # student.nicmar.ac.in
+    display_prefix = local[-4:].upper()               # 2019
+    domain_part = domain[:3].upper()          # STU
+    display_payload = f"{display_prefix}{domain_part}{role_code}{exp_short}"
+
+    return f"{display_payload}-{signature}" 
 
 # Backward compatibility
 def generate_deterministic_license_key(name, email, role, college, expiry_date):
